@@ -1,0 +1,10 @@
+# clasp project link (contains your scriptId)
+.clasp.json
+.clasprc.json
+# VS Code Local History
+.history/
+# Backup made before the clean-up
+.backup-before-cleanup/
+node_modules/
+.DS_Store
+Thumbs.db
